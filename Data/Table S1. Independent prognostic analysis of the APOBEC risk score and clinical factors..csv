@@ -1,0 +1,4 @@
+Variable,Uni_HR,Uni_95%CI,Uni_P,Multi_HR,Multi_95%CI,Multi_P
+RiskScore,1.019,0.968-1.073,0.468,1.019,0.98-1.059,0.3481
+Age,0.994,0.955-1.034,0.7587,0.994,0.969-1.02,0.661
+Stage,191208099.624,0.0-inf,0.9994,inf,nan-nan,
